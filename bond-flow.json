@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asof": "2026-11-28",
+  "asof": "2026-11-29",
   "observationOnly": true,
   "riskWeight": 0,
   "affectsADD": false,
   "validation": "미검증 가설 · 전향적 관찰 중 · 적중률 미산출",
   "yield": {
     "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data",
-    "retrievedAt": "2026-11-28T01:04:00+00:00",
+    "retrievedAt": "2026-11-29T00:57:25+00:00",
     "series": "Investing.com UST 10Y yield daily weekday closes",
     "method": "Wilder RSI(14): first 14 arithmetic-average changes, then (previous*13+change)/14; excludes current session and weekends.",
     "sessionCount": 188,
@@ -763,9 +763,16 @@
         "observedAt": "2026-11-28T01:04:00+00:00",
         "source": "US market calendar",
         "status": "토요일 현물시장 휴장·11/27 완료값 반영"
+      },
+      {
+        "date": "2026-11-29",
+        "value": null,
+        "observedAt": "2026-11-29T00:57:25+00:00",
+        "source": "US market calendar",
+        "status": "일요일 현물시장 휴장·11/27 완료값 유지"
       }
     ],
-    "updateNote": "11/28 재조회: 11/27 Investing 완료 4.943%(고가4.943·저가4.863) 추가, Wilder RSI46.34로 재계산. 과거 당시 스냅샷은 보존."
+    "updateNote": "11/29 주말 재조회: 새 완료세션 없음. 11/27 Flow 종가4.943%·Wilder RSI46.34와 화살표 상태를 그대로 유지하며 세션 수를 늘리지 않음."
   },
   "patterns": {
     "momentumSlowdownCandidate": false,
@@ -774,14 +781,14 @@
     "rsiDifference": -14.027728652455565,
     "rule": "Latest completed close exceeds prior 20-session maximum close while RSI is lower. Descriptive pair; no proven exhaustion threshold.",
     "state": "다시 악화",
-    "stateNote": "11/27 금리4.848→4.943(+9.5bp), RSI38.05→46.34(+8.29p)로 반등해 11/24~11/25 완화 구간 종료. 새 상승 화살표는 1세션이라 아직 미표시.",
+    "stateNote": "11/27 금리4.848→4.943(+9.5bp), RSI38.05→46.34(+8.29p) 반등 상태 유지. 11/29는 주말이라 경과 세션·연속 방향·화살표를 추가하지 않음.",
     "firstCandidateDate": "2026-10-05",
     "elapsedCompletedSessions": 36,
     "yieldChangeFromFirstBp": -36.8,
     "rsiChangeFromFirstPoints": -29.414707986557296,
     "yieldChangeDayBp": 9.5,
     "rsiChangeDayPoints": 8.290268695126393,
-    "positionConfirmation": "CFTC 11/17 [주간지표] 유지. 11/24 새 공식 자료가 아직 게시되지 않아 11/27 반등의 신규 롱·숏커버 구분은 확인대기.",
+    "positionConfirmation": "CFTC 11/17 [주간지표] 유지. 추수감사절 지연 발표가 11/30 15:30 ET 예정이라 11/27 반등의 신규 롱·숏커버 구분은 확인대기.",
     "changes": {
       "3": {
         "sessions": 3,
@@ -809,7 +816,7 @@
     "price": null,
     "volume": null,
     "settlement": null,
-    "checkedAt": "2026-11-28T01:04:00+00:00"
+    "checkedAt": "2026-11-29T00:57:25+00:00"
   },
   "cftc": {
     "url": "https://www.cftc.gov/dea/futures/financial_lf.htm",
@@ -843,17 +850,17 @@
     "coversCandidateDate": true,
     "frequency": "weekly",
     "frequencyLabel": "주간지표",
-    "verifiedAt": "2026-11-28T01:04:00+00:00",
-    "collectedAt": "2026-11-28T01:04:00+00:00",
-    "checkedAt": "2026-11-28T01:04:00+00:00",
+    "verifiedAt": "2026-11-29T00:57:25+00:00",
+    "collectedAt": "2026-11-29T00:57:25+00:00",
+    "checkedAt": "2026-11-29T00:57:25+00:00",
     "newReport": false,
     "reportReleaseDate": "2026-11-20",
     "reportPageUpdatedDate": "2026-11-20",
-    "reportReleaseNote": "11/28 10시 KST 재확인: 공식 현재 [주간지표]는 포지션 기준 11/17·발표 11/20. 11/24 보고서는 공식 current 페이지에 아직 없어 11/27 흐름의 수급 확인대기.",
+    "reportReleaseNote": "11/29 10시 KST 재확인: 공식 현재 [주간지표]는 포지션 기준11/17·발표11/20. Thanksgiving 지연분은 11/30 15:30 ET 발표 예정으로 아직 미게시.",
     "coversReversalDate": true,
     "note": "11/17 자산운용사 순롱 증가와 레버리지 총숏·순숏 확대가 병존. 11/27 반등을 포괄하지 않아 실제 신규 duration 매수 또는 숏커버 종료를 확정하지 않음."
   },
-  "rawFile": "data/bond-flow-raw-20261128.json",
+  "rawFile": "data/bond-flow-raw-20261129.json",
   "events": [
     {
       "eventId": "UST10Y-MOMENTUM-20261005",
@@ -1827,12 +1834,10 @@
     "moveSource": "https://www.investing.com/indices/ice-bofaml-move-historical-data",
     "yieldIntradayRangeBp": 8,
     "priorYieldIntradayRangeBp": 13.1,
-    "retrievedAt": "2026-11-28T01:04:00+00:00",
-    "note": "최신 완료 UST10Y Flow 종가 11/27 4.943%, RSI46.34. 1세션 금리+9.5bp·RSI+8.29p로 완화 뒤 재악화."
+    "retrievedAt": "2026-11-29T00:57:25+00:00",
+    "note": "11/29 주말·새 완료세션 없음. 최신 UST10Y Flow는 11/27 종가4.943%, RSI46.34; 재악화 상태와 세션 수 유지."
   },
-  "newCompletedSessions": [
-    "2026-11-27"
-  ],
+  "newCompletedSessions": [],
   "marketObservations": {
     "completed": {
       "fxSessionDate": "2026-11-27",
@@ -1860,19 +1865,19 @@
       "officialTableLatest": "2026-11-27"
     },
     "current": {
-      "collectedAt": "2026-11-28T01:04:00+00:00",
+      "collectedAt": "2026-11-29T00:57:25+00:00",
       "fx": {
         "value": 159.5385,
         "dayLow": 159.1409,
-        "status": "금요일 완료·토요일 휴장"
+        "status": "일요일 휴장·11/27 완료"
       },
       "jgb": {
         "value": 2.653,
-        "status": "시장 완료",
+        "status": "일요일 휴장·11/27 시장 완료",
         "curveCrossCheck": 2.7034
       },
       "korea": {
-        "status": "금요일 완료",
+        "status": "일요일 휴장·11/27 완료",
         "kospiMove": "+4.34%",
         "skHynixMove": "+5.41%",
         "samsungMove": "+4.55%"
@@ -1896,7 +1901,7 @@
       }
     }
   },
-  "retrievedAt": "2026-11-28T01:04:00+00:00",
+  "retrievedAt": "2026-11-29T00:57:25+00:00",
   "sourceRevisions": [
     {
       "metric": "USDJPY",
